@@ -53,6 +53,10 @@
   .wall .row > a img { aspect-ratio: var(--r); }
 }
 
+/* pointing at one sculpture lets the others step back */
+#strip img { transition: transform 0.5s, filter 0.4s; }
+@media (hover: hover) { #strip:has(a:hover) a:not(:hover) img { filter: brightness(0.55); } }
+
 @keyframes rise { from { transform: translateY(70px); } }
 @keyframes drift { from { transform: translateX(-26px); } to { transform: translateX(26px); } }
 @keyframes turn { to { transform: rotate(360deg); } }

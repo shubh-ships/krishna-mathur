@@ -23,9 +23,10 @@ function Sculptures() {
   const row = useRef(null)
   const move = (d) => row.current.scrollBy({ left: d * row.current.clientWidth * 0.7, behavior: 'smooth' })
   return (
-    <div className="relative z-10 mt-auto">
-      <div className="absolute inset-x-0 bottom-0 h-[68px] bg-ink max-xl:h-[140px]" />
-      <div ref={row} id="works" className="no-bar flex snap-x snap-proximity overflow-x-auto px-3 [--h:clamp(250px,42vh,330px)] sm:px-6 xl:justify-between xl:[--h:clamp(280px,25vw,440px)]">
+    <section id="works" className="relative bg-linear-to-b from-[#1f4231] to-[#14261c] pt-16 text-chalk sm:pt-24">
+      <div className="gutter"><Title>Sculptures</Title></div>
+      <div className="absolute inset-x-0 bottom-0 h-[78px] bg-ink max-xl:h-[154px]" />
+      <div ref={row} id="strip" className="no-bar flex snap-x snap-proximity overflow-x-auto px-3 [--h:clamp(290px,46vh,400px)] sm:px-6 xl:justify-between xl:[--h:clamp(280px,25vw,440px)]">
         {group('sculpture').map((w, i) => (
           <a key={w.slug} href={`#${w.slug}`} className="group flex w-[calc(var(--h)*.6)] flex-none snap-center flex-col items-center justify-end xl:w-auto xl:flex-1">
             <img src={`./img/${w.slug}-cut.webp`} alt={`${w.title}, sculpture`} style={{ height: `calc(var(--h) * ${heights[i] / 100})` }}
@@ -41,7 +42,7 @@ function Sculptures() {
           </button>
         ))}
       </div>
-    </div>
+    </section>
   )
 }
 
@@ -74,15 +75,15 @@ export default function Home() {
   return (
     <>
       <main>
-        <section className="relative flex min-h-[min(100svh,900px)] xl:min-h-[max(100svh,52vw)] flex-col overflow-hidden bg-linear-to-b from-cream to-[#f0c488]">
+        <section className="relative flex h-[min(92svh,900px)] min-h-[600px] flex-col overflow-hidden bg-linear-to-b from-cream to-[#f0c488] xl:h-[max(92svh,50vw)]">
           <Header />
-          <div className="absolute inset-x-0 bottom-[72px] h-[clamp(430px,60%,620px)] max-xl:bottom-[140px]"><Landscape /></div>
-          <div className="gutter relative z-10 pt-4 pb-10 sm:pt-6">
+          <div className="absolute inset-x-0 bottom-0 h-[62%] min-h-[370px] sm:h-[66%]"><Landscape /></div>
+          <div className="gutter relative z-10 pt-4 sm:pt-6">
             <h1 className="max-w-[11em] text-[clamp(46px,8vw,112px)] leading-[.95]">Dr. Gayatri Mathur</h1>
-            <p className="mt-4 max-w-[25em] text-lg leading-snug font-medium sm:text-xl">Sculpture, scrap-metal installations, murals and paintings drawn from the lakes, forests, faith and folk art of Kumaon.</p>
+            <p className="mt-4 max-w-[27em] text-lg leading-snug font-medium sm:text-xl">Sculpture, scrap-metal installations, murals and paintings drawn from the lakes, forests, faith and folk art of Kumaon.</p>
           </div>
-          <Sculptures />
         </section>
+        <Sculptures />
         <div className="aipan" />
 
         <section className="gutter py-16 sm:py-28">
