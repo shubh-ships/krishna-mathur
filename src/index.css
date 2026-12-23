@@ -1,0 +1,64 @@
+@import '@fontsource/yatra-one/latin-400.css';
+@import '@fontsource/mukta/latin-400.css';
+@import '@fontsource/mukta/latin-500.css';
+@import '@fontsource/mukta/latin-600.css';
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'Yatra One', Georgia, serif;
+  --font-sans: Mukta, system-ui, sans-serif;
+  --color-cream: #f4e7ca;
+  --color-chalk: #fff6e2;
+  --color-ink: #22170f;
+  --color-ochre: #9c6728;
+  --color-geru: #9b1c1c;
+  --color-night: #0e2b35;
+}
+
+@layer base {
+  :root { color-scheme: light; }
+  body { @apply bg-cream text-ink font-sans text-[17px] leading-relaxed; overflow-x: clip; }
+  h1, h2, h3 { @apply font-display font-normal leading-[1.06] text-balance; }
+  a, button { -webkit-tap-highlight-color: transparent; }
+  :focus-visible { outline: 3px solid var(--color-ochre); outline-offset: 4px; }
+}
+
+/* side gutter that respects phone notches */
+@utility gutter {
+  padding-left: max(5vw, 18px, env(safe-area-inset-left, 0px));
+  padding-right: max(5vw, 18px, env(safe-area-inset-right, 0px));
+}
+
+/* the Aipan border, painted white on geru red */
+@utility aipan {
+  height: 72px;
+  background: var(--color-geru) url('/aipan.svg') repeat-x center top;
+}
+
+@utility no-bar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
+
+/* Gallery: rows of equal height on wide screens, a tight two-column wall on phones */
+.wall { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-flow: dense; gap: 26px 14px; }
+.wall .row { display: contents; }
+.wall .wide { grid-column: span 2; }
+.wall .tall img { aspect-ratio: 0.72; }
+.wall .wide img { aspect-ratio: var(--r); }
+@media (min-width: 700px) {
+  .wall { display: grid; grid-template-columns: minmax(0, 1fr); gap: 48px; }
+  .wall .row { display: flex; gap: clamp(16px, 2vw, 30px); }
+  .wall .row > a { flex: var(--r) 1 0; }
+  .wall .row > a img { aspect-ratio: var(--r); }
+}
+
+@keyframes rise { from { transform: translateY(70px); } }
+@keyframes drift { from { transform: translateX(-26px); } to { transform: translateX(26px); } }
+@keyframes turn { to { transform: rotate(360deg); } }
+.rise { animation: rise 1.8s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.drift { animation: drift 14s ease-in-out infinite alternate; }
+.turn { animation: turn 180s linear infinite; transform-origin: center; will-change: transform; }
+@media (prefers-reduced-motion: reduce) {
+  *, ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; transition: none !important; }
+}

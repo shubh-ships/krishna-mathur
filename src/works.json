@@ -1,0 +1,720 @@
+[
+  {
+    "slug": "footprints-of-civilisation",
+    "title": "Footprints of Civilisation",
+    "subtitle": "",
+    "group": "sculpture",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Sculpture",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#8e1b1b",
+    "images": [
+      {
+        "src": "footprints-of-civilisation",
+        "w": 1086,
+        "h": 1448
+      }
+    ],
+    "cutout": true,
+    "text": [
+      "Inspired by the traditional Aipan art of Kumaon and the prehistoric cave paintings of the Almora region, this sculpture reflects the enduring artistic spirit of the Himalayan landscape. The central geometric motif draws from the ritual patterns and sacred symbolism of Aipan, while the rising vertical forms evoke the ancient rock surfaces that preserve traces of early human expression.",
+      "The artwork celebrates the continuity of human creativity—from prehistoric expressions on cave walls to the living folk traditions of Kumaon—connecting memory, identity and cultural heritage across generations."
+    ]
+  },
+  {
+    "slug": "the-enduring-tiger",
+    "title": "The Enduring Tiger",
+    "subtitle": "Guardian of Kumaon",
+    "group": "sculpture",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Sculpture",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#7a3c12",
+    "images": [
+      {
+        "src": "the-enduring-tiger",
+        "w": 1086,
+        "h": 1448
+      }
+    ],
+    "cutout": true,
+    "text": [
+      "Inspired by the majestic tiger, an enduring symbol of the forests, wilderness and ecological heritage of Kumaon, this sculpture represents the strength, grace and spirit of the Himalayan landscape. Its stylised form captures the distinctive character of the tiger through flowing lines and minimal contours, creating a contemporary interpretation of this magnificent creature.",
+      "The tiger stands as a symbolic guardian, welcoming visitors to Kumaon—the beautiful land of forests, mountains and wildlife. The artwork celebrates the region's rich biodiversity and reminds us of our shared responsibility to preserve its natural heritage for generations to come."
+    ]
+  },
+  {
+    "slug": "the-living-landscape",
+    "title": "The Living Landscape",
+    "subtitle": "Pathways of Kumaon",
+    "group": "sculpture",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Sculpture",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#5b2338",
+    "images": [
+      {
+        "src": "the-living-landscape",
+        "w": 1086,
+        "h": 1448
+      }
+    ],
+    "cutout": true,
+    "text": [
+      "Inspired by the traditional Aipan art of Kumaon, this sculpture celebrates the distinctive landscape and agrarian heritage of the Himalayan hills. Its ascending, interlocking forms evoke winding mountain roads and terraced fields, reflecting the ingenuity and resilience of Kumaon's farming communities.",
+      "The engraved geometric motifs reinterpret the ritual vocabulary of Aipan, bringing together folk traditions, mountain architecture and the enduring relationship between people and nature. The artwork celebrates the cultural identity and living heritage of Kumaon."
+    ]
+  },
+  {
+    "slug": "sacred-landscapes",
+    "title": "Sacred Landscapes",
+    "subtitle": "The spirit of Kumaon",
+    "group": "sculpture",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Sculpture",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#14505e",
+    "images": [
+      {
+        "src": "sacred-landscapes",
+        "w": 1086,
+        "h": 1448
+      }
+    ],
+    "cutout": true,
+    "text": [
+      "Inspired by the spiritual traditions and natural landscape of Kumaon, this sculpture brings together the symbolism of the local deity, the revered Bell Temple and the majestic Himalayan hills. The carved temple motifs and sacred bell evoke the region's deep-rooted faith and living traditions, while the flowing lines at the base represent the Kosi River, winding through the valleys of Kumaon.",
+      "The artwork celebrates the inseparable relationship between faith, landscape and cultural identity, capturing the sacred spirit of a region where mountains, rivers and traditions shape everyday life."
+    ]
+  },
+  {
+    "slug": "rooted-in-the-hills",
+    "title": "Rooted in the Hills",
+    "subtitle": "Wings beyond",
+    "group": "sculpture",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Sculpture",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#27482f",
+    "images": [
+      {
+        "src": "rooted-in-the-hills",
+        "w": 1086,
+        "h": 1448
+      }
+    ],
+    "cutout": true,
+    "text": [
+      "Inspired by the resilient ferns that flourish across the rugged landscapes of Kumaon, this sculpture celebrates the quiet strength of nature and the enduring spirit of its people. The unfolding fern motif symbolises resilience, renewal and the ability to thrive against the hardships of mountain life. The ascending birds represent generations of Kumaonis who, rooted in their homeland, spread their wings to distant places in search of work and service, particularly in the armed forces.",
+      "The artwork brings together nature, belonging and migration, honouring the deep emotional bond between the people of Kumaon and the hills that remain their eternal home."
+    ]
+  },
+  {
+    "slug": "celestial-rhythms",
+    "title": "Celestial Rhythms",
+    "subtitle": "Cosmic heritage of Kumaon",
+    "group": "sculpture",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Sculpture",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#7c1a24",
+    "images": [
+      {
+        "src": "celestial-rhythms",
+        "w": 1086,
+        "h": 1448
+      }
+    ],
+    "cutout": true,
+    "text": [
+      "The celestial forms of the sun and moon symbolise the rhythms of time, life and the natural world, while the intricate geometric engravings draw from the traditional Aipan art of Kumaon.",
+      "The flowing sculptural form brings together traces of prehistoric expression and living folk traditions, celebrating Kumaon's enduring cultural memory and humanity's timeless fascination with the universe."
+    ]
+  },
+  {
+    "slug": "aquatic-heritage",
+    "title": "Aquatic Heritage",
+    "subtitle": "The living waters of Kumaon",
+    "group": "sculpture",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Sculpture",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#17476b",
+    "images": [
+      {
+        "src": "aquatic-heritage",
+        "w": 1086,
+        "h": 1448
+      }
+    ],
+    "cutout": true,
+    "text": [
+      "The sculpture celebrates Bhimtal's fish cultivation traditions, the freshwater heritage of Kumaon and the ecological relationship between its lakes, hills, flora and fauna. It represents the region's natural abundance and the livelihoods sustained by its waters."
+    ]
+  },
+  {
+    "slug": "the-kumaon-tiger",
+    "title": "The Kumaon Tiger",
+    "subtitle": "Guardian of the wilderness",
+    "group": "sculpture",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Sculpture",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#4a3a12",
+    "images": [
+      {
+        "src": "the-kumaon-tiger",
+        "w": 1086,
+        "h": 1448
+      }
+    ],
+    "cutout": true,
+    "text": [
+      "Celebrating the majestic Kumaon Tiger, this sculpture pays tribute to the region's rich wildlife heritage and the legendary wilderness of the Jim Corbett landscape. The prominently carved tiger face and paw print embody strength, courage and the enduring spirit of the Himalayan forests. Atop the sculpture, the colourful Monal, Uttarakhand's state bird, adds a vibrant expression of the region's extraordinary biodiversity.",
+      "Together, the tiger and Monal symbolise the natural wealth of Kumaon, celebrating its forests, wildlife and the responsibility to preserve this precious ecological heritage for generations to come."
+    ]
+  },
+  {
+    "slug": "the-boatmen-of-kumaon",
+    "title": "The Boatmen of Kumaon",
+    "subtitle": "",
+    "group": "public",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Sculpture",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#0f4f66",
+    "images": [
+      {
+        "src": "the-boatmen-of-kumaon",
+        "w": 1500,
+        "h": 844
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "Inspired by the traditional boatmen of the Kumaon region of Uttarakhand, this sculpture celebrates the enduring relationship between people, water and the cultural landscape of the Himalayas.",
+      "The boatmen, with their distinctive attire, boats and sails, represent the spirit of Kumaoni life, where rowing across the lakes is not merely a means of livelihood but also a cherished part of the region’s heritage and identity.",
+      "Through this installation, we pay tribute to the skill, resilience and traditions of the boatmen who have shaped the cultural memory of Kumaon across generations."
+    ]
+  },
+  {
+    "slug": "kumaon-regiment",
+    "title": "Kumaon Regiment",
+    "subtitle": "",
+    "group": "public",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "",
+    "medium": "Scrap metal",
+    "size": "Life-size sculptures",
+    "location": "",
+    "color": "#3a3f2a",
+    "images": [
+      {
+        "src": "kumaon-regiment",
+        "w": 401,
+        "h": 505
+      },
+      {
+        "src": "kumaon-regiment-2",
+        "w": 401,
+        "h": 505
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "Dedicated to the valour and legacy of the Kumaon Regiment, this sculpture honours the courage, sacrifice and unwavering commitment of the soldiers who have served the nation.",
+      "Depicting soldiers standing proudly in formation and holding the Ashoka Chakra, the installation symbolises national pride, discipline, unity and selfless service.",
+      "Rooted in the martial traditions and historical legacy of Kumaon, the artwork pays tribute to generations of brave soldiers whose contribution continues to inspire the region and the nation."
+    ]
+  },
+  {
+    "slug": "mother-earth",
+    "title": "Mother Earth",
+    "subtitle": "The lakes of Uttarakhand",
+    "group": "public",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Sculpture",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#17473f",
+    "images": [
+      {
+        "src": "mother-earth",
+        "w": 445,
+        "h": 866
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "This sculpture celebrates Mother Earth as the nurturing spirit and life-giving force behind the beautiful lakes of Uttarakhand. Represented through a feminine figure, she symbolises nature's abundance, serenity and enduring connection with water. The flowing water emerging from her hands signifies the precious streams and lakes that sustain life, while the rich earthy colours reflect the landscape, cultural traditions and natural heritage of the Kumaon region. The work is a tribute to the delicate relationship between humanity and nature, reminding us of our responsibility to preserve the pristine lakes and ecological treasures of the Himalayas."
+    ]
+  },
+  {
+    "slug": "daffodils",
+    "title": "Daffodils",
+    "subtitle": "",
+    "group": "public",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "",
+    "medium": "Scrap metal",
+    "size": "",
+    "location": "",
+    "color": "#8a1720",
+    "images": [
+      {
+        "src": "daffodils",
+        "w": 1086,
+        "h": 1448
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "Inspired by the resilience and grace of Kumaoni women farmers, this sculpture depicts a young girl holding a giant flower, symbolising the relationship between women, agriculture and the natural landscape of Kumaon.",
+      "The flower evokes the cultivation of daffodils in the Himalayan hills, representing beauty, renewal and hope. Through this work, the artist celebrates the often-unrecognised contribution of rural women in sustaining agricultural traditions, nurturing the land and preserving the cultural heritage of the region. Created using reclaimed scrap metal, the sculpture also reflects the possibilities of transforming discarded materials into meaningful public art."
+    ]
+  },
+  {
+    "slug": "jim-corbett-park",
+    "title": "Jim Corbett Park",
+    "subtitle": "",
+    "group": "public",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "",
+    "medium": "Scrap metal",
+    "size": "",
+    "location": "",
+    "color": "#5a330f",
+    "images": [
+      {
+        "src": "jim-corbett-park",
+        "w": 1448,
+        "h": 1086
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "Inspired by the rich biodiversity of the Kumaon region and the legacy of Jim Corbett National Park, this installation brings together iconic wildlife, including the tiger, elephant, deer and Himalayan birds.",
+      "Arranged around a flowing fountain, the sculptures celebrate the delicate relationship between wildlife, forests and water. The composition reflects the ecological richness of the Himalayan foothills and highlights the importance of conservation and coexistence between humans and nature.",
+      "Crafted from reclaimed scrap metal, the installation transforms discarded industrial material into a celebration of the region's natural heritage."
+    ]
+  },
+  {
+    "slug": "nainital-landscape",
+    "title": "Nainital Landscape",
+    "subtitle": "The lake and the hills",
+    "group": "public",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "",
+    "medium": "Cement relief and colour",
+    "size": "",
+    "location": "",
+    "color": "#0d5163",
+    "images": [
+      {
+        "src": "nainital-landscape",
+        "w": 1048,
+        "h": 590
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "Inspired by the scenic beauty of Nainital, this mural celebrates the iconic lake, its traditional boats and the surrounding mountains of Kumaon.",
+      "The composition captures the tranquillity of the lake, the gentle movement of water and the distinctive landscape of the Himalayan foothills. The boats resting along the shoreline evoke the timeless relationship between the people of Kumaon and their lakes.",
+      "Executed in cement relief and finished in natural colours inspired by the region, the mural transforms the station's boundary wall into a visual introduction to the mountains.",
+      "The artwork welcomes travellers to Kumaon, celebrating its natural beauty, cultural identity and enduring connection with the landscape."
+    ]
+  },
+  {
+    "slug": "aipan",
+    "title": "Aipan",
+    "subtitle": "The sacred geometry of Kumaon",
+    "group": "public",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "",
+    "medium": "Hand-painted artwork",
+    "size": "",
+    "location": "Kathgodam Railway Station",
+    "color": "#8c1218",
+    "images": [
+      {
+        "src": "aipan",
+        "w": 1086,
+        "h": 1448
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "Rooted in the traditional folk art of Kumaon, these pillars reinterpret the distinctive visual language of Aipan, characterised by intricate white patterns against auspicious red backgrounds.",
+      "Traditionally created during festivals, ceremonies and important rituals, Aipan motifs represent prosperity, spirituality and the cultural identity of Kumaoni households.",
+      "By translating these traditional patterns onto the architectural pillars of Kathgodam Railway Station, the installation brings a cherished regional art form into the contemporary public space, welcoming travellers with the artistic and cultural heritage of the Kumaon hills."
+    ]
+  },
+  {
+    "slug": "architectural-heritage-of-kumaon",
+    "title": "Architectural Heritage of Kumaon",
+    "subtitle": "",
+    "group": "public",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "",
+    "medium": "Cement relief and colour",
+    "size": "",
+    "location": "",
+    "color": "#6d1714",
+    "images": [
+      {
+        "src": "architectural-heritage-of-kumaon",
+        "w": 1500,
+        "h": 844
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "Inspired by the traditional wooden architecture of Kumaon, this mural reinterprets the distinctive architectural vocabulary of the region through contemporary cement relief.",
+      "Drawing from historic hill homes and temple façades, the artwork incorporates arched windows, carved pillars, layered cornices and ornamental details that reflect the craftsmanship of traditional Kumaoni architecture.",
+      "The relief patterns recreate the character of hand-carved wood, while the use of regional colours and Aipan-inspired motifs establishes a visual connection with the cultural traditions of the hills.",
+      "The mural transforms the station's architectural façade into a celebration of Kumaon's built heritage, welcoming visitors through a visual journey into the history, craftsmanship and cultural identity of the region."
+    ]
+  },
+  {
+    "slug": "the-living-heritage-of-kumaon",
+    "title": "The Living Heritage of Kumaon",
+    "subtitle": "",
+    "group": "public",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Mural",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#1c4a3c",
+    "images": [
+      {
+        "src": "the-living-heritage-of-kumaon",
+        "w": 1453,
+        "h": 545
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "Inspired by the natural beauty and cultural traditions of Uttarakhand, this mural brings together the region's rich landscape and everyday village life. The composition depicts the Himalayan mountains, tranquil waters, flowering vegetation and the colourful birdlife of the hills, alongside women engaged in traditional activities and folk musicians celebrating the region's cultural heritage. Through these interconnected elements, the artwork reflects the harmony between nature, community and tradition, presenting a visual tribute to the living heritage of Kumaon."
+    ]
+  },
+  {
+    "slug": "chholiya",
+    "title": "Chholiya",
+    "subtitle": "The traditional martial folk dance of Uttarakhand",
+    "group": "painting",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Painting",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#6b3410",
+    "images": [
+      {
+        "src": "chholiya",
+        "w": 1280,
+        "h": 960
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "This painting depicts the vibrant Chholiya dancers of Uttarakhand, a traditional folk dance deeply rooted in the region's cultural heritage. Traditionally performed during wedding processions and festive celebrations, Chholiya is characterised by energetic movements, colourful traditional costumes, and the rhythmic beats of indigenous drums and musical instruments. With origins in the martial traditions of the Kumaon region, this dance symbolises valour, courage, celebration and community spirit. The artwork captures the dynamic energy and enduring cultural legacy of Uttarakhand."
+    ]
+  },
+  {
+    "slug": "phool-dei-and-ghughuti",
+    "title": "Phool Dei & Ghughuti",
+    "subtitle": "Celebrating the spring traditions of Kumaon",
+    "group": "painting",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Painting",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#40291a",
+    "images": [
+      {
+        "src": "phool-dei-and-ghughuti",
+        "w": 1000,
+        "h": 1500
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "This painting brings together two cherished folk traditions of Uttarakhand – Phool Dei and Ghughuti. Phool Dei, the spring festival, welcomes the new season as children decorate doorsteps with fresh flowers, offering prayers for prosperity and happiness. Ghughuti, celebrated during Makar Sankranti, is a beloved Kumaoni festival in which children wear garlands of traditional sweetmeats and offer them to crows, symbolising nature, togetherness and the bond between generations. The artwork celebrates the innocence of childhood, the warmth of family and the rich cultural heritage of Kumaon."
+    ]
+  },
+  {
+    "slug": "the-kumaoni-woman",
+    "title": "The Kumaoni Woman",
+    "subtitle": "Grace and timeless heritage",
+    "group": "painting",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Painting",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#7a3608",
+    "images": [
+      {
+        "src": "the-kumaoni-woman",
+        "w": 1280,
+        "h": 960
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "This painting portrays a Kumaoni woman adorned in traditional attire, exquisite jewellery and the vibrant Pichora, reflecting the rich cultural identity of Uttarakhand. Framed by an old wooden window, her gentle expression captures the warmth, grace and quiet strength of the women of Kumaon. The artwork celebrates the region's enduring customs, traditional craftsmanship and the beauty of its cultural heritage, lovingly preserved through generations."
+    ]
+  },
+  {
+    "slug": "paltan-bazaar",
+    "title": "Paltan Bazaar, Almora",
+    "subtitle": "",
+    "group": "painting",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Painting",
+    "medium": "Oil on canvas",
+    "size": "",
+    "location": "",
+    "color": "#6a2f1b",
+    "images": [
+      {
+        "src": "paltan-bazaar",
+        "w": 764,
+        "h": 1049
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "An oil-on-canvas portrayal of the vibrant Paltan Bazaar in Almora, capturing the charm of its traditional market lanes, colourful shops, local vendors and everyday life. The painting celebrates the cultural heritage, architectural character and enduring spirit of Almora’s old bazaar, where Kumaoni traditions and community life continue to thrive."
+    ]
+  },
+  {
+    "slug": "holi",
+    "title": "Holi",
+    "subtitle": "The festival of colours in Nainital",
+    "group": "painting",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Painting",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#5d1b3a",
+    "images": [
+      {
+        "src": "holi",
+        "w": 1280,
+        "h": 960
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "This vibrant painting captures the joyous spirit of Holi, celebrated with great enthusiasm in the beautiful hill town of Nainital. Depicting a lively gathering immersed in colours, music and festivity, the artwork reflects the warmth of community, togetherness and the rich cultural traditions of Kumaon. The vivid hues symbolise happiness, renewal and the triumph of good over evil, bringing alive the timeless spirit of India's festival of colours."
+    ]
+  },
+  {
+    "slug": "kumaon-woollens",
+    "title": "Kumaon Woollens",
+    "subtitle": "Weaving a legacy since 1973",
+    "group": "painting",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Painting",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#3a2a1e",
+    "images": [
+      {
+        "src": "kumaon-woollens",
+        "w": 710,
+        "h": 1016
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "This painting captures the traditional art of handloom weaving at Kumaon Woollens, established in 1973. It pays tribute to the skilled artisans whose dedication and craftsmanship have kept the rich textile traditions of Kumaon alive through generations. Each thread reflects a legacy of patience, skill and cultural identity, transforming natural wool into beautiful handcrafted textiles. The artwork celebrates the enduring spirit of traditional craftsmanship, the dignity of artisan communities and the preservation of India's rich handloom heritage."
+    ]
+  },
+  {
+    "slug": "trekking-trails-of-nainital",
+    "title": "Trekking Trails of Nainital",
+    "subtitle": "",
+    "group": "painting",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Painting",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#1b4433",
+    "images": [
+      {
+        "src": "trekking-trails-of-nainital",
+        "w": 1280,
+        "h": 960
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "This painting celebrates the scenic trekking trails of Nainital, capturing the joy of exploring the natural beauty of the Kumaon Himalayas. Surrounded by towering trees, verdant hills and the tranquil waters of the lake, a group of trekkers journeys through the picturesque mountain landscape. The artwork reflects the spirit of adventure, the serenity of the mountains and the deep connection between people and nature, inviting us to discover and preserve the enchanting landscapes of Uttarakhand."
+    ]
+  },
+  {
+    "slug": "khadi-holi-and-baithaki-holi",
+    "title": "Khadi Holi & Baithaki Holi",
+    "subtitle": "The musical heritage of Kumaon",
+    "group": "painting",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Painting",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#28406e",
+    "images": [
+      {
+        "src": "khadi-holi-and-baithaki-holi",
+        "w": 1000,
+        "h": 1500
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "This painting celebrates the distinctive Holi traditions of the Kumaon region of Uttarakhand. Khadi Holi, performed in groups standing together in traditional attire, brings alive the festive spirit through graceful movements, folk songs and rhythmic music. Baithaki Holi, celebrated in intimate gatherings, is rooted in classical ragas and devotional singing, accompanied by traditional instruments such as the harmonium and tabla. Together, these traditions reflect the region's rich musical heritage, community bonds and timeless celebration of the festival of colours."
+    ]
+  },
+  {
+    "slug": "pichora",
+    "title": "Pichora",
+    "subtitle": "The sacred bridal veil of Kumaon",
+    "group": "painting",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Painting",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#701f10",
+    "images": [
+      {
+        "src": "pichora",
+        "w": 1280,
+        "h": 960
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "This painting celebrates the traditional Pichora, an iconic symbol of Kumaoni culture and a cherished part of the region's wedding traditions. Worn by women on auspicious occasions, the vibrant yellow and red Pichora, adorned with traditional motifs, represents prosperity, good fortune, marital blessings and cultural identity. The artwork honours the grace and beauty of Kumaoni women and the rich heritage passed down through generations."
+    ]
+  },
+  {
+    "slug": "a-glimpse-of-nainital",
+    "title": "A Glimpse of Nainital",
+    "subtitle": "",
+    "group": "painting",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Painting",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#23422f",
+    "images": [
+      {
+        "src": "a-glimpse-of-nainital",
+        "w": 582,
+        "h": 804
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "This painting celebrates the charm and cultural heritage of Nainital's Flats. It brings together landmarks and local establishments that have shaped the town's identity, including the historic Capitol Cinema, Kumaon Woollens, established in 1973, Handloom Heritage and The Pahari Store, known for its handcrafted candles. Set against the picturesque backdrop of Naini Lake and the surrounding Kumaon hills, the artwork captures the spirit of local craftsmanship, traditional shopping and the timeless character of this beloved hill town. It is a tribute to Nainital's enduring legacy of culture, commerce and community."
+    ]
+  },
+  {
+    "slug": "shri-golju-devta",
+    "title": "Shri Golju Devta",
+    "subtitle": "The temple of bells, Ghorakhal",
+    "group": "painting",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Painting",
+    "medium": "Oil on canvas",
+    "size": "",
+    "location": "",
+    "color": "#3b3216",
+    "images": [
+      {
+        "src": "shri-golju-devta",
+        "w": 1280,
+        "h": 960
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "This oil-on-canvas painting depicts the sacred shrine of Shri Golju Devta at Ghorakhal, near Nainital, a revered spiritual landmark of Uttarakhand. Known for its countless bells offered by devotees as symbols of faith, gratitude and fulfilled wishes, the temple stands as a testament to the deep-rooted spiritual traditions of Kumaon. The artwork captures the divine presence, timeless devotion and sacred atmosphere of this unique pilgrimage site, celebrating the enduring bond between faith, culture and community."
+    ]
+  },
+  {
+    "slug": "kainchi-dham",
+    "title": "Kainchi Dham",
+    "subtitle": "The sacred abode of Neem Karoli Baba",
+    "group": "painting",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Painting",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#54370f",
+    "images": [
+      {
+        "src": "kainchi-dham",
+        "w": 1010,
+        "h": 719
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "Nestled amidst the lush green hills of Kumaon near Nainital, Kainchi Dham is a revered spiritual sanctuary dedicated to Shri Neem Karoli Baba. This sacred ashram attracts devotees and seekers from across the world, offering a place of peace, faith and spiritual reflection. Surrounded by the serene beauty of the Himalayas, the temple symbolises Baba's timeless teachings of love, compassion, selfless service and devotion. The painting celebrates the spiritual heritage of Uttarakhand and the divine tranquillity of Kainchi Dham."
+    ]
+  },
+  {
+    "slug": "kumaoni-topi",
+    "title": "Kumaoni Topi",
+    "subtitle": "The traditional craft of Almora",
+    "group": "painting",
+    "artist": "Shalini Tandon",
+    "type": "Painting",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#1f4a4a",
+    "images": [
+      {
+        "src": "kumaoni-topi",
+        "w": 896,
+        "h": 684
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "This painting celebrates the traditional Kumaoni topi, an iconic symbol of the cultural identity and heritage of Uttarakhand. Depicting an elderly craftsman engaged in the making of the traditional cap, the artwork reflects the rich craftsmanship and artistic traditions of Almora.",
+      "The distinctive shape, colourful embroidered borders and intricate geometric patterns of the Kumaoni topi represent the region's traditional textile aesthetics and cultural pride. More than an element of everyday attire, the topi embodies a deep sense of belonging, community and regional identity. Through this artwork, we pay tribute to the artisans and traditional skills that have preserved Kumaon's unique material culture and living heritage across generations."
+    ]
+  }
+]
