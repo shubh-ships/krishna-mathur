@@ -1,4 +1,5 @@
 import { place } from './App.jsx'
+import { email, phone, social } from './studio.js'
 
 export const Mark = ({ className = 'w-[74px]' }) => (
   <svg className={className} viewBox="515 60 820 390" aria-hidden="true">
@@ -10,15 +11,18 @@ export const Mark = ({ className = 'w-[74px]' }) => (
   </svg>
 )
 
-export const Header = () => (
-  <header className="gutter relative z-20 flex items-center justify-between gap-4 pt-[max(14px,env(safe-area-inset-top,0px))] pb-3">
-    <a href="#home" onClick={() => (place.homeY = 0)} className="flex min-h-11 items-center gap-3.5" aria-label="Krishna Mati Studio, home">
-      <Mark />
-      <span className="font-display text-xl max-sm:hidden">Krishna Mati Studio</span>
-    </a>
-    <nav className="flex gap-4 sm:gap-8">
-      {['Works', 'About', 'Contact'].map((n) => (
-        <a key={n} href={`#${n.toLowerCase()}`} className="flex min-h-11 items-center font-medium underline-offset-8 hover:underline">{n}</a>
+const links = [['Studio', 'studio'], ['Works', 'works'], ['Artist', 'artist'], ['Contact', 'contact']]
+export const Header = ({ home }) => (
+  <header className={`gutter relative z-20 flex items-center gap-3 pt-[max(14px,env(safe-area-inset-top,0px))] pb-3 ${home ? 'justify-center sm:justify-end' : 'justify-between'}`}>
+    {!home && (
+      <a href="#home" onClick={() => (place.homeY = 0)} className="flex min-h-11 items-center gap-3.5" aria-label="Krishna Mati Studio, home">
+        <Mark className="w-[58px] sm:w-[74px]" />
+        <span className="font-logo text-[17px] tracking-[.12em] uppercase max-md:hidden">Krishna Mati Studio</span>
+      </a>
+    )}
+    <nav className={`flex ${home ? 'gap-6 sm:gap-8' : 'gap-3.5 sm:gap-8'}`}>
+      {links.map(([n, id]) => (
+        <a key={id} href={`#${id}`} className="flex min-h-11 items-center font-medium underline-offset-8 hover:underline max-sm:text-base">{n}</a>
       ))}
     </nav>
   </header>
@@ -38,18 +42,39 @@ export const Chowki = ({ className = '' }) => (
   </svg>
 )
 
-export const Footer = () => (
-  <footer id="contact" className="bg-ink text-cream">
-    <div className="aipan" />
-    <div className="gutter flex flex-wrap justify-between gap-x-12 gap-y-8 py-14 pb-[max(56px,env(safe-area-inset-bottom,0px))] sm:py-20">
-      <div>
-        <h2 className="text-4xl sm:text-5xl">Contact the studio</h2>
-        <p className="mt-3 max-w-md text-cream/85">For commissions, exhibitions and questions about a work.</p>
-      </div>
-      <div className="font-display text-[clamp(19px,5.4vw,30px)]">
-        <a className="flex min-h-12 items-center underline decoration-1 underline-offset-8" href="mailto:krishnamatistudio@gmail.com">krishnamatistudio@gmail.com</a>
-        <a className="flex min-h-12 items-center underline decoration-1 underline-offset-8" href="tel:+919821426929">+91 98214 26929</a>
-      </div>
-    </div>
-  </footer>
+const Big = ({ href, children, ...p }) => (
+  <a href={href} {...p} className="flex min-h-12 w-fit items-center underline decoration-1 underline-offset-8 hover:decoration-2">{children}</a>
 )
+export const Footer = () => {
+  return (
+    <footer id="contact" className="bg-ink text-cream">
+      <div className="aipan" />
+      <div className="gutter grid gap-x-[6vw] gap-y-14 py-16 sm:py-24 md:grid-cols-[1.25fr_1fr]">
+        <div>
+          <h2 className="text-[clamp(38px,7vw,84px)]">Contact us</h2>
+          <p className="mt-4 max-w-md text-lg">Write to Krishna Mati Studio about commissions, exhibitions or any work on this site.</p>
+          <div className="mt-6 font-display text-[clamp(19px,5.4vw,30px)]">
+            <Big href={`mailto:${email}`}>{email}</Big>
+            <Big href={`tel:${phone.dial}`}>{phone.show}</Big>
+          </div>
+        </div>
+        <div>
+          <h2 className="text-[clamp(38px,7vw,84px)]">Follow us</h2>
+          <ul className="mt-5 flex flex-wrap gap-x-9 gap-y-2 font-display text-[clamp(19px,5.4vw,26px)]">
+            {social.map(({ name, url, Icon }) => (
+              <li key={name}>
+                <a href={url} target="_blank" rel="noreferrer" className="group flex min-h-14 w-fit items-center gap-3.5">
+                  <span className="grid size-12 flex-none place-items-center rounded-full bg-cream text-ink transition-colors group-hover:bg-geru group-hover:text-cream"><Icon className="size-6" aria-hidden="true" /></span>
+                  <span className="underline-offset-8 group-hover:underline">{name}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+      <div className="gutter flex items-center gap-4 border-t border-cream/25 pt-6 pb-[max(28px,env(safe-area-inset-bottom,0px))]">
+        <Mark className="w-14" /><span className="font-logo text-[15px] tracking-[.12em] uppercase">Krishna Mati Studio</span>
+      </div>
+    </footer>
+  )
+}

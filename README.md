@@ -9,6 +9,7 @@ React + Tailwind CSS, built with Vite.
 To put it online, upload the contents of `dist/` to any web host. It needs no server setup.
 
 - `src/works.json`: every artwork's title, text, medium, page colour and photos
+- `src/studio.js`: email, phone and social media links
 - `src/Home.jsx`: main page (the gallery rows are listed near the top)
 - `src/Work.jsx`: the one layout all artwork pages share
 - `src/Landscape.jsx`: the illustrated Kumaon scene

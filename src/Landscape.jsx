@@ -92,7 +92,7 @@ export default function Landscape() {
       <path d={Array.from({ length: 96 }, (_, i) => { const x = i * 15 + vary(i) * 8; const h = 12 + vary(i + 3) * 16; return `M${x} 592q${2 + vary(i) * 5} ${-h / 2} ${vary(i + 7) * 12 - 6} ${-h}` }).join('')} fill="none" stroke="#7fa64f" strokeWidth="3" strokeLinecap="round" />
       {[[150, 0.72], [340, 0.6], [545, 0.74], [905, 0.72], [1090, 0.62], [1270, 0.74]].map(([x, s]) => <Buransh key={x} x={x} y={612} s={s} />)}
       {[[240, 0.7], [452, 0.62], [632, 0.72], [742, 0.8], [830, 0.6], [1000, 0.7], [1180, 0.72], [1350, 0.66]].map(([x, s]) => <Fern key={x} x={x} y={616} s={s} />)}
-      <path d="M-40 618Q300 606 720 616T1480 611V660H-40Z" fill="#1f4231" />
+      <path d="M-40 618Q300 606 720 616T1480 611V660H-40Z" fill="#f4e7ca" />
     </svg>
   )
 }

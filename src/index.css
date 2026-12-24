@@ -1,4 +1,5 @@
 @import '@fontsource/yatra-one/latin-400.css';
+@import '@fontsource/noto-serif/latin-500.css';
 @import '@fontsource/mukta/latin-400.css';
 @import '@fontsource/mukta/latin-500.css';
 @import '@fontsource/mukta/latin-600.css';
@@ -6,6 +7,7 @@
 
 @theme {
   --font-display: 'Yatra One', Georgia, serif;
+  --font-logo: 'Noto Serif', Georgia, serif; /* the lettering of the studio's logo */
   --font-sans: Mukta, system-ui, sans-serif;
   --color-cream: #f4e7ca;
   --color-chalk: #fff6e2;

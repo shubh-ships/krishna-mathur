@@ -1,7 +1,7 @@
 import { useRef } from 'react'
 import works from './works.json'
 import Landscape from './Landscape.jsx'
-import { Chowki, Footer, Header } from './parts.jsx'
+import { Chowki, Footer, Header, Mark } from './parts.jsx'
 
 const group = (g) => works.filter((w) => w.group === g)
 // how the works hang together, row by row
@@ -75,14 +75,32 @@ export default function Home() {
   return (
     <>
       <main>
-        <section className="relative flex h-[min(92svh,900px)] min-h-[600px] flex-col overflow-hidden bg-linear-to-b from-cream to-[#f0c488] xl:h-[max(92svh,50vw)]">
-          <Header />
-          <div className="absolute inset-x-0 bottom-0 h-[62%] min-h-[370px] sm:h-[66%]"><Landscape /></div>
-          <div className="gutter relative z-10 pt-4 sm:pt-6">
-            <h1 className="max-w-[11em] text-[clamp(46px,8vw,112px)] leading-[.95]">Dr. Gayatri Mathur</h1>
-            <p className="mt-4 max-w-[27em] text-lg leading-snug font-medium sm:text-xl">Sculpture, scrap-metal installations, murals and paintings drawn from the lakes, forests, faith and folk art of Kumaon.</p>
+        <section className="relative flex h-[min(92svh,900px)] min-h-[600px] sm:h-[max(92svh,calc(36.3vw+365px))] flex-col overflow-hidden bg-linear-to-b from-cream to-[#f0c488]">
+          <Header home />
+          <div className="absolute inset-x-0 bottom-0 h-[56%] min-h-[330px] sm:h-[60%]"><Landscape /></div>
+          <div className="gutter relative z-10 pt-2 text-center">
+            <h1 className="font-logo font-medium uppercase">
+              <Mark className="mx-auto w-[clamp(118px,11vw,170px)]" />
+              <span className="mt-4 block pl-[.16em] text-[clamp(30px,6vw,84px)] leading-none tracking-[.16em]">Krishna Mati</span>
+              <span className="mt-2 block pl-[.5em] text-[clamp(16px,2.4vw,32px)] leading-tight tracking-[.5em] sm:mt-3">Studio</span>
+            </h1>
+            <p className="mx-auto mt-4 max-w-[30em] text-lg leading-snug font-medium text-balance sm:text-xl">Meaningful, site-specific and sustainable artworks in public spaces</p>
           </div>
         </section>
+
+        <section id="studio" className="gutter grid items-center gap-x-[5vw] gap-y-10 py-16 sm:py-28 lg:grid-cols-[1.1fr_1fr]">
+          <div className="max-w-[680px]">
+            <Title>About Krishna Mati Studio</Title>
+            <p className="text-[21px] leading-snug sm:text-2xl">Krishna Mati Studio is a creative initiative dedicated to meaningful, site-specific and sustainable artworks in public spaces.</p>
+            <p className="mt-6">Working with artists, sculptors, artisans and craftspeople, the studio brings traditional knowledge together with contemporary practice.</p>
+            <p className="mt-4">It creates public sculptures, scrap-metal installations and murals, often using reclaimed materials to celebrate local histories, cultural identities and ecology.</p>
+          </div>
+          <a href="#jim-corbett-park" className="group block">
+            <img src="./img/jim-corbett-park.jpg" width={works.find((w) => w.slug === 'jim-corbett-park').images[0].w} height={works.find((w) => w.slug === 'jim-corbett-park').images[0].h} alt="Jim Corbett Park, a scrap-metal installation" className="w-full" />
+            <span className="mt-3 block underline-offset-4 group-hover:underline">Jim Corbett Park, made in scrap metal</span>
+          </a>
+        </section>
+        <div className="aipan" />
         <Sculptures />
         <div className="aipan" />
 
@@ -102,7 +120,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="about" className="relative overflow-hidden bg-geru text-chalk">
+        <section id="artist" className="relative overflow-hidden bg-geru text-chalk">
           <div className="gutter relative grid items-center gap-x-[5vw] gap-y-6 pt-10 pb-20 sm:py-28 lg:grid-cols-[minmax(0,640px)_minmax(0,1fr)]">
             <div className="relative -mx-[14vw] grid place-items-center sm:mx-auto sm:w-[560px] lg:order-2 lg:-mr-[4vw] lg:w-full">
               <Chowki className="turn w-full opacity-70" />
@@ -110,20 +128,16 @@ export default function Home() {
             </div>
             <div className="max-w-[640px]">
               <Title>About the artist</Title>
-              <p className="text-[21px] leading-snug sm:text-2xl">Born and brought up across Nainital, Almora and Haldwani, Dr. Gayatri Mathur comes from a Kumaoni family associated with Kumaon Woollens. Growing up connected to the region’s traditions of craftsmanship and material culture, she developed a deep engagement with its cultural heritage.</p>
-              <p className="mt-6">An artist, curator and cultural administrator with over two decades of experience, she explores the intersections of cultural memory, ecology, sustainability and contemporary public art, often translating regional narratives and traditional visual languages into sculptural expressions. Her curatorial practice focuses on indigenous, feminist and socially engaged art forms.</p>
-              <p className="mt-4">She currently serves as a Programme Officer at Lalit Kala Akademi. She has curated and coordinated exhibitions in Poland, Austria, Mexico and Bangladesh, and serves on academic boards and juries across India.</p>
+              <p className="text-[21px] leading-snug sm:text-2xl">Dr. Gayatri Mathur is an accomplished visual artist, curator and cultural administrator with over two decades of experience across academic institutions, international cultural platforms and the Ministry of Culture, Government of India.</p>
+              <p className="mt-6">Born and brought up across Nainital, Almora and Haldwani, she comes from a Kumaoni family associated with Kumaon Woollens. Growing up connected to the region’s traditions of craftsmanship and material culture, she developed a deep engagement with its cultural heritage.</p>
+              <p className="mt-4">Her practice explores the intersections of cultural memory, ecology, sustainability and contemporary public art, often translating regional narratives and traditional visual languages into sculptural expressions. Her curatorial practice focuses on indigenous, feminist and socially engaged art forms, with a strong emphasis on cultural diplomacy and sustainable art.</p>
+              <p className="mt-4">She has curated and coordinated exhibitions in Poland, Austria, Mexico and Bangladesh, and serves on academic boards and juries across India. Her work bridges traditional practices and contemporary expression, fostering inclusive narratives in the visual arts.</p>
             </div>
           </div>
           <div className="relative bg-[#7a1214]">
-            <div className="gutter grid gap-12 py-14 sm:py-20 lg:grid-cols-[1.4fr_1fr_1.2fr] lg:gap-16">
-              <div>
-                <h3 className="text-3xl">About the studio</h3>
-                <p className="mt-4 max-w-[60ch]">Krishna Mati Studio is a creative initiative dedicated to meaningful, site-specific and sustainable artworks in public spaces. Working with artists, sculptors, artisans and craftspeople, the studio brings traditional knowledge together with contemporary practice.</p>
-                <p className="mt-4 max-w-[60ch]">It creates public sculptures, scrap-metal installations and murals, often using reclaimed materials to celebrate local histories, cultural identities and ecology.</p>
-              </div>
-              <List title="Selected initiatives" items={['G20 Waste to Wonder National Animal Park', 'Varanasi Public Sculpture Project', 'Project PARI', 'India’s participation in the FIL Guadalajara Book Fair']} />
-              <List title="Education" items={['D.Litt. (in progress), Rajkumari Indira Singh Kala Sangit Vishwavidyalaya, Khairagarh', 'Ph.D. in Drawing & Painting, Banasthali Vidyapith', 'MA, Central Saint Martins, University of the Arts London', 'MBA in Human Resource, Manipal University Jaipur']} />
+            <div className="gutter grid gap-12 py-14 sm:py-20 lg:grid-cols-2 lg:gap-16">
+              <List title="At Lalit Kala Akademi" lead="Dr. Mathur currently serves as a Programme Officer at Lalit Kala Akademi, where she has led national and international art initiatives, including:" items={['G20 Waste to Wonder National Animal Park', 'Varanasi Public Sculpture Project', 'Project PARI', 'India’s participation in the FIL Guadalajara Book Fair']} />
+              <List title="Education" items={['D.Litt. (currently pursuing), Rajkumari Indira Singh Kala Sangit Vishwavidyalaya, Khairagarh', 'Ph.D. in Drawing & Painting, Banasthali Vidyapith', 'MA, Central Saint Martins College of Art and Design, University of the Arts London', 'MBA in Human Resource, Manipal University Jaipur']} />
             </div>
           </div>
         </section>
@@ -133,9 +147,10 @@ export default function Home() {
   )
 }
 
-const List = ({ title, items }) => (
+const List = ({ title, lead, items }) => (
   <div>
     <h3 className="text-3xl">{title}</h3>
+    {lead && <p className="mt-4 max-w-[56ch]">{lead}</p>}
     <ul className="mt-4 space-y-2.5">{items.map((t) => <li key={t} className="leading-snug">{t}</li>)}</ul>
   </div>
 )
