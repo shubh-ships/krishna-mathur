@@ -441,6 +441,29 @@
     ]
   },
   {
+    "slug": "chholiya-of-kumaon",
+    "title": "Chholiya",
+    "subtitle": "The martial folk dance of Kumaon",
+    "group": "painting",
+    "artist": "Dr. Gayatri Mathur",
+    "type": "Painting",
+    "medium": "",
+    "size": "",
+    "location": "",
+    "color": "#1f3a5c",
+    "images": [
+      {
+        "src": "chholiya-of-kumaon",
+        "w": 983,
+        "h": 673
+      }
+    ],
+    "cutout": false,
+    "text": [
+      "This painting portrays the vibrant Chholiya dance, a centuries-old folk tradition of the Kumaon region of Uttarakhand. Traditionally performed during wedding processions and festive occasions, this energetic dance draws upon the region’s martial heritage, symbolising valour, courage and celebration. Accompanied by traditional drums and indigenous musical instruments, the performers bring alive the rich cultural traditions and collective spirit of the Kumaoni people. The artwork celebrates the living heritage of Uttarakhand, passed down through generations."
+    ]
+  },
+  {
     "slug": "phool-dei-and-ghughuti",
     "title": "Phool Dei & Ghughuti",
     "subtitle": "Celebrating the spring traditions of Kumaon",

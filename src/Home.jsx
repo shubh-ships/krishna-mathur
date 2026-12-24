@@ -11,11 +11,11 @@ const publicRows = [
   ['nainital-landscape', 'architectural-heritage-of-kumaon'],
 ]
 const paintingRows = [
-  ['chholiya', 'phool-dei-and-ghughuti', 'the-kumaoni-woman'],
+  ['chholiya', 'chholiya-of-kumaon'],
+  ['phool-dei-and-ghughuti', 'the-kumaoni-woman', 'pichora'],
   ['paltan-bazaar', 'holi', 'kumaon-woollens'],
   ['trekking-trails-of-nainital', 'khadi-holi-and-baithaki-holi', 'a-glimpse-of-nainital'],
-  ['pichora', 'shri-golju-devta'],
-  ['kainchi-dham', 'kumaoni-topi'],
+  ['shri-golju-devta', 'kainchi-dham', 'kumaoni-topi'],
 ]
 const heights = [94, 100, 90, 98, 92, 100, 95, 98] // a natural, uneven skyline
 
@@ -103,8 +103,11 @@ export default function Home() {
         </section>
 
         <section id="about" className="relative overflow-hidden bg-geru text-chalk">
-          <div className="absolute -top-64 -right-40 w-[460px] opacity-35 sm:-top-24 sm:-right-60 sm:w-[720px] lg:-right-40 lg:w-[860px] lg:opacity-60"><Chowki className="turn w-full" /></div>
-          <div className="gutter relative py-20 sm:py-28">
+          <div className="gutter relative grid items-center gap-x-[5vw] gap-y-6 pt-10 pb-20 sm:py-28 lg:grid-cols-[minmax(0,640px)_minmax(0,1fr)]">
+            <div className="relative -mx-[14vw] grid place-items-center sm:mx-auto sm:w-[560px] lg:order-2 lg:-mr-[4vw] lg:w-full">
+              <Chowki className="turn w-full opacity-70" />
+              <img src="./img/gayatri-mathur.jpg" width="384" height="384" alt="Dr. Gayatri Mathur" loading="lazy" className="absolute w-[48.5%] rounded-full" />
+            </div>
             <div className="max-w-[640px]">
               <Title>About the artist</Title>
               <p className="text-[21px] leading-snug sm:text-2xl">Born and brought up across Nainital, Almora and Haldwani, Dr. Gayatri Mathur comes from a Kumaoni family associated with Kumaon Woollens. Growing up connected to the region’s traditions of craftsmanship and material culture, she developed a deep engagement with its cultural heritage.</p>
