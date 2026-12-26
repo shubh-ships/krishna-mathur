@@ -1,6 +1,5 @@
 import { useRef } from 'react'
 import works from './works.json'
-import Landscape from './Landscape.jsx'
 import { Chowki, Footer, Header, Mark } from './parts.jsx'
 
 const group = (g) => works.filter((w) => w.group === g)
@@ -9,6 +8,7 @@ const publicRows = [
   ['the-boatmen-of-kumaon', 'kumaon-regiment', 'mother-earth'],
   ['daffodils', 'jim-corbett-park', 'aipan'],
   ['nainital-landscape', 'architectural-heritage-of-kumaon'],
+  ['the-living-heritage-of-kumaon'],
 ]
 const paintingRows = [
   ['chholiya', 'chholiya-of-kumaon'],
@@ -53,7 +53,7 @@ const Card = ({ w }) => {
   return (
     <a href={`#${w.slug}`} className={`group block min-w-0 ${wide ? 'wide' : 'tall'}`} style={{ '--r': r.toFixed(3) }}>
       <span className="block overflow-hidden">
-        <img src={`./img/${src}-s.jpg`} srcSet={`./img/${src}-s.jpg 760w, ./img/${src}.jpg 1400w`} sizes="(min-width:700px) 40vw, 92vw" width={a} height={b} alt={w.title} loading="lazy"
+        <img src={`./img/${src}-s.jpg`} srcSet={`./img/${src}-s.jpg 760w, ./img/${src}.jpg 1400w`} sizes={r > 2 ? '92vw' : '(min-width:700px) 40vw, 92vw'} width={a} height={b} alt={w.title} loading="lazy"
           className="w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]" />
       </span>
       <b className="mt-3 block font-display text-xl leading-tight font-normal underline-offset-4 group-hover:underline sm:text-[22px]">{w.title}</b>
@@ -75,17 +75,21 @@ export default function Home() {
   return (
     <>
       <main>
-        <section className="relative flex h-[min(92svh,900px)] min-h-[600px] sm:h-[max(92svh,calc(36.3vw+365px))] flex-col overflow-hidden bg-linear-to-b from-cream to-[#f0c488]">
+        <section className="relative flex min-h-[max(600px,92svh)] flex-col overflow-hidden bg-linear-to-b from-[#fbf3e0] to-[#f3d9a4]">
           <Header home />
-          <div className="absolute inset-x-0 bottom-0 h-[56%] min-h-[330px] sm:h-[60%]"><Landscape /></div>
-          <div className="gutter relative z-10 pt-2 text-center">
+          <div className="gutter relative z-10 grid flex-1 place-content-center pt-4 pb-8 text-center sm:pb-6">
             <h1 className="font-logo font-medium uppercase">
-              <Mark className="mx-auto w-[clamp(118px,11vw,170px)]" />
-              <span className="mt-4 block pl-[.16em] text-[clamp(30px,6vw,84px)] leading-none tracking-[.16em]">Krishna Mati</span>
-              <span className="mt-2 block pl-[.5em] text-[clamp(16px,2.4vw,32px)] leading-tight tracking-[.5em] sm:mt-3">Studio</span>
+              <Mark className="mx-auto w-[clamp(140px,14vw,250px)]" />
+              <span className="mt-5 block pl-[.16em] text-[clamp(31px,7.4vw,124px)] leading-none tracking-[.16em]">Krishna Mati</span>
+              <span className="mt-3 block pl-[.5em] text-[clamp(17px,2.7vw,42px)] leading-tight tracking-[.5em]">Studio</span>
             </h1>
-            <p className="mx-auto mt-4 max-w-[30em] text-lg leading-snug font-medium text-balance sm:text-xl">Meaningful, site-specific and sustainable artworks in public spaces</p>
+            <p className="mx-auto mt-5 max-w-[30em] text-lg leading-snug font-medium text-balance sm:text-xl">Meaningful, site-specific and sustainable artworks in public spaces</p>
           </div>
+          {/* The whole mural on wide screens; on phones it glides slowly from end to end. */}
+          <a href={`#${mural.slug}`} aria-label={`${mural.title}, a mural`} className="group relative block h-[310px] flex-none overflow-hidden sm:h-[380px] lg:h-[21vw]">
+            <img src={`./img/${mural.images[0].src}.jpg`} width={mural.images[0].w} height={mural.images[0].h} alt="Painted relief mural of a pheasant, flowers, a lake, mountains and Kumaoni villagers" fetchPriority="high" className="glide absolute -top-[37%] left-0 h-[180%] w-auto max-w-none lg:h-auto lg:w-full" />
+            <span className="gutter absolute inset-x-0 bottom-0 bg-linear-to-t from-black/80 to-transparent pt-10 pb-3 font-medium text-cream underline-offset-4 group-hover:underline">{mural.title}, mural</span>
+          </a>
         </section>
 
         <section id="studio" className="gutter grid items-center gap-x-[5vw] gap-y-10 py-16 sm:py-28 lg:grid-cols-[1.1fr_1fr]">
@@ -110,10 +114,6 @@ export default function Home() {
         </section>
 
         <section className="bg-night text-chalk">
-          <a href={`#${mural.slug}`} className="group block">
-            <img src={`./img/${mural.images[0].src}.jpg`} width={mural.images[0].w} height={mural.images[0].h} alt={mural.title} loading="lazy" className="w-full max-sm:h-[260px] max-sm:object-cover max-sm:object-[78%_50%]" />
-            <span className="gutter block pt-5"><b className="font-display text-2xl font-normal underline-offset-4 group-hover:underline sm:text-3xl">{mural.title}</b></span>
-          </a>
           <div className="gutter py-16 sm:py-28">
             <Title>Paintings</Title>
             <Wall rows={paintingRows} />
@@ -135,8 +135,7 @@ export default function Home() {
             </div>
           </div>
           <div className="relative bg-[#7a1214]">
-            <div className="gutter grid gap-12 py-14 sm:py-20 lg:grid-cols-2 lg:gap-16">
-              <List title="At Lalit Kala Akademi" lead="Dr. Mathur currently serves as a Programme Officer at Lalit Kala Akademi, where she has led national and international art initiatives, including:" items={['G20 Waste to Wonder National Animal Park', 'Varanasi Public Sculpture Project', 'Project PARI', 'India’s participation in the FIL Guadalajara Book Fair']} />
+            <div className="gutter py-14 sm:py-20">
               <List title="Education" items={['D.Litt. (currently pursuing), Rajkumari Indira Singh Kala Sangit Vishwavidyalaya, Khairagarh', 'Ph.D. in Drawing & Painting, Banasthali Vidyapith', 'MA, Central Saint Martins College of Art and Design, University of the Arts London', 'MBA in Human Resource, Manipal University Jaipur']} />
             </div>
           </div>
@@ -147,10 +146,9 @@ export default function Home() {
   )
 }
 
-const List = ({ title, lead, items }) => (
+const List = ({ title, items }) => (
   <div>
     <h3 className="text-3xl">{title}</h3>
-    {lead && <p className="mt-4 max-w-[56ch]">{lead}</p>}
-    <ul className="mt-4 space-y-2.5">{items.map((t) => <li key={t} className="leading-snug">{t}</li>)}</ul>
+    <ul className="mt-5 grid gap-x-16 gap-y-3 lg:grid-cols-2">{items.map((t) => <li key={t} className="leading-snug">{t}</li>)}</ul>
   </div>
 )

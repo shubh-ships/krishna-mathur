@@ -59,11 +59,9 @@
 #strip img { transition: transform 0.5s, filter 0.4s; }
 @media (hover: hover) { #strip:has(a:hover) a:not(:hover) img { filter: brightness(0.55); } }
 
-@keyframes rise { from { transform: translateY(70px); } }
-@keyframes drift { from { transform: translateX(-26px); } to { transform: translateX(26px); } }
+@keyframes glide { from { transform: translateX(-4%); } to { transform: translateX(calc(-100% + 100vw)); } }
 @keyframes turn { to { transform: rotate(360deg); } }
-.rise { animation: rise 1.8s cubic-bezier(0.2, 0.8, 0.2, 1); }
-.drift { animation: drift 14s ease-in-out infinite alternate; }
+@media (max-width: 1023px) { .glide { transform: translateX(-12%); animation: glide 45s ease-in-out infinite alternate; } }
 .turn { animation: turn 180s linear infinite; transform-origin: center; will-change: transform; }
 @media (prefers-reduced-motion: reduce) {
   *, ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; transition: none !important; }

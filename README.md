@@ -12,7 +12,6 @@ To put it online, upload the contents of `dist/` to any web host. It needs no se
 - `src/studio.js`: email, phone and social media links
 - `src/Home.jsx`: main page (the gallery rows are listed near the top)
 - `src/Work.jsx`: the one layout all artwork pages share
-- `src/Landscape.jsx`: the illustrated Kumaon scene
 - `src/parts.jsx`: header, footer, logo mark and Aipan drawing
 - `public/img/`: photos (`name.jpg` large, `name-s.jpg` small, `name-cut.webp` sculpture cutouts)
 
